@@ -3,7 +3,7 @@
 Calculadora de tasas para Venezuela, en una sola página. Abre en el navegador del
 teléfono y se puede instalar como app (PWA).
 
-**👉 https://cimadevgroup.github.io/calculadolar/**
+**👉 https://mikedazs.github.io/calculadolar/**
 
 ## Las ocho tasas
 
